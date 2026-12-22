@@ -1,0 +1,4 @@
+h: which file to use for which model
+
+123  ->  F/FYHD/hh.ir
+LQ9  ->  LQ9.ir

@@ -1,0 +1,13 @@
+Vodafone: which file to use for which model
+
+1._GigaTv_Cable_Box_2              ->  1._GigaTv_Cable_Box_2.ir
+Giga_TV                            ->  Giga_TV.ir
+Giga_TV_Box_2                      ->  Giga_TV_Box_2.ir
+Giga_TV_Home_Bluetooth_controlled  ->  Giga_TV_Home_Bluetooth_controlled.ir
+GigaTV_4K_BOX                      ->  GigaTV_4K_BOX.ir
+GigaTV_4K_box_2                    ->  GigaTV_4K_BOX.ir
+GigaTV_Cable_Box2                  ->  GigaTV_Cable_Box2.ir
+GigaTV_Cable_Box_2                 ->  GigaTV_Cable_Box_2.ir
+Sagemcom                           ->  Sagemcom.ir
+TV_Center_1000                     ->  TV_Center_1000.ir
+Vodafone_TV                        ->  Vodafone_TV.ir

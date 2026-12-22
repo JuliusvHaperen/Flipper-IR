@@ -1,0 +1,20 @@
+Tevion: which file to use for which model
+
+DRW-1000      ->  DRW-1000.ir
+DRW-1605_HDD  ->  DRW-1605_HDD.ir
+DRW-8005      ->  DRW-8005.ir
+DVD-2007-F    ->  DVD-2007-F.ir
+DVD-3000      ->  DVD-3000.ir
+HTS1302       ->  HTS1302.ir
+LCD_TV2294    ->  LCD_TV2294.ir
+LCD_TV_2292   ->  LCD_TV_2292.ir
+LCD_TV_2411   ->  LCD_TV_2411.ir
+LCDTV2411     ->  LCD_TV_2411.ir
+MCD-214       ->  MCD-214.ir
+MCD-7000      ->  MCD-7000.ir
+MCD-83        ->  MCD-83.ir
+MCD221        ->  MCD221.ir
+MD-80975      ->  MD-80975.ir
+MD-9007       ->  MD-9007.ir
+TSTB18        ->  TSTB18.ir
+TV-7400-2     ->  TV-7400-2.ir

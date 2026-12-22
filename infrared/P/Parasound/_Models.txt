@@ -1,0 +1,26 @@
+Parasound: which file to use for which model
+
+200PRE           ->  200PRE.ir
+2100             ->  2100.ir
+AVC-1800         ->  AVC-1800.ir
+D3               ->  D3.ir
+Halo_Integrated  ->  Halo_Integrated.ir
+Halo_P3          ->  Halo_P3.ir
+Halo_P5          ->  Halo_P5.ir
+Halo_P6          ->  Halo_P6.ir
+Halo_P7          ->  Halo_P7.ir
+Halo_T3          ->  Halo_T3.ir
+HINT_6           ->  HINT_6.ir
+JC-2             ->  JC-2.ir
+JC2_BP           ->  JC2BP.ir
+JC2BP            ->  JC2BP.ir
+NC7100           ->  NC7100.ir
+P6               ->  P6.ir
+P7               ->  P7.ir
+T_DQ-1600        ->  T_DQ-1600.ir
+TDQ-150          ->  TDQ-150.ir
+TDQ-1500         ->  TDQ-1500.ir
+ZAMP_v.2         ->  ZAMP_v.2.ir
+ZAMPV.3          ->  ZAMPV.3.ir
+Zpre3            ->  Zpre3.ir
+Ztuner_V.2       ->  Ztuner_V.2.ir

@@ -1,0 +1,17 @@
+Kinivo: which file to use for which model
+
+301bn                 ->  301bn.ir
+350BN                 ->  350BN.ir
+360BNT                ->  360BNT.ir
+450BNT                ->  450BNT.ir
+501BN                 ->  501BN.ir
+550                   ->  550.ir
+550BN                 ->  550BN.ir
+550BN_2               ->  550BN_2.ir
+550BN_3               ->  550BN.ir
+560BNT                ->  560BNT.ir
+840BN                 ->  840BN.ir
+840BN_2               ->  840BN.ir
+8K_4PORT_HDMI_Switch  ->  8K_4PORT_HDMI_Switch.ir
+K501                  ->  K501.ir
+SW-840BN              ->  SW-840BN.ir

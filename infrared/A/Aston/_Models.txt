@@ -1,0 +1,22 @@
+Aston: which file to use for which model
+
+Bee-box           ->  Bee-box.ir
+Diva_HD_Easy      ->  Diva_HD_Easy.ir
+Diva_HD_premium   ->  Diva_HD_premium.ir
+MEO_TNT-200       ->  MEO_TNT-200.ir
+Simba-302         ->  Simba-302.ir
+Simba_201         ->  Simba_201.ir
+Simba_201S        ->  Simba_201S.ir
+Simba_201SV       ->  Simba_201SV.ir
+Simba_202         ->  Simba_202.ir
+Simba_302         ->  Simba-302.ir
+Simba_HD          ->  Simba_HD.ir
+SIMBA_HD_Premium  ->  SIMBA_HD_Premium.ir
+SIMBA_HD_Twin     ->  SIMBA_HD_Twin.ir
+Wamba_HD          ->  Wamba_HD.ir
+Xena_1500         ->  Xena_1500.ir
+Xena_1600         ->  Xena_1600.ir
+Xena_1700         ->  Xena_1700.ir
+XENA_1800         ->  XENA_1800.ir
+XENA_2000         ->  XENA_2000.ir
+Xena_HD_Twin      ->  Xena_HD_Twin.ir

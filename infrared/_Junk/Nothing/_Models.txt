@@ -1,0 +1,3 @@
+Nothing: which file to use for which model
+
+Nothing  ->  G/Gree/GWH12ACC-K6DNA1F_I.ir

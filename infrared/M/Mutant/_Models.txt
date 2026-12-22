@@ -1,0 +1,8 @@
+Mutant: which file to use for which model
+
+HD51     ->  HD51_4.ir
+HD51_2   ->  HD51_2.ir
+HD51_3   ->  HD51_4.ir
+HD51_4   ->  HD51_4.ir
+HD60     ->  HD60.ir
+HD66_SE  ->  HD66_SE.ir

@@ -1,0 +1,4 @@
+HTS: which file to use for which model
+
+4000C  ->  4000C.ir
+7300   ->  S/Strong/SRT_4653.ir

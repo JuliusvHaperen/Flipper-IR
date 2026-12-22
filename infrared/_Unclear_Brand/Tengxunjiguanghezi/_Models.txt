@@ -1,0 +1,3 @@
+Tengxunjiguanghezi: which file to use for which model
+
+df  ->  S/Skyworth/HS8100.ir

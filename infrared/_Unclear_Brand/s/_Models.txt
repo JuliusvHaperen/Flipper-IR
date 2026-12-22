@@ -1,0 +1,3 @@
+s: which file to use for which model
+
+RM-PJ28  ->  S/Sony/ES_5000_Laser_Projector.ir

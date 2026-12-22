@@ -1,0 +1,3 @@
+RELE: which file to use for which model
+
+on_off  ->  I/IR05/iR05_relay_board.ir

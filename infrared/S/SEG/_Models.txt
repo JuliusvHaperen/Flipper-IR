@@ -1,0 +1,21 @@
+SEG: which file to use for which model
+
+AS1021       ->  AS1021.ir
+DTR-151      ->  DTR-151.ir
+DTR-401      ->  DTR-401.ir
+DTR-402      ->  DTR-402.ir
+DTR-502      ->  DTR-502.ir
+DTR-602      ->  DTR-602.ir
+DTR-602-II   ->  DTR-602-II.ir
+DTR-605      ->  DTR-605.ir
+DTR-701      ->  DTR-701.ir
+DTR-710      ->  DTR-710.ir
+DTR-720      ->  DTR-720.ir
+DTR_730      ->  DTR_730.ir
+kansas       ->  kansas.ir
+LCD_TV-3000  ->  LCD_TV-3000.ir
+Minnesota    ->  Minnesota.ir
+Mythos_32    ->  Mythos_32.ir
+SB_1150_HD   ->  SB_1150_HD.ir
+SB_1150HD    ->  SB_1150_HD.ir
+SB_1250HD    ->  SB_1250HD.ir

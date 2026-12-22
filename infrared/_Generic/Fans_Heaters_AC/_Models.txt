@@ -1,0 +1,10 @@
+Fans_Heaters_AC: which file to use for which model
+
+Air_cooler_BFK_1901        ->  S/Sancusto_Ventilator/SHF1.ir
+Air_cooler_Coolboy_Ice_50  ->  Air_cooler_Coolboy_Ice_50.ir
+Air_cooler_JH-MTF01R       ->  Air_cooler_JH-MTF01R.ir
+fan_1                      ->  fan_1.ir
+fans_fans                  ->  fans_fans.ir
+generic_heater_generic     ->  generic_heater_generic.ir
+heater_heate               ->  L/life_smart/_Unclear_Model/1.ir
+heater_heater              ->  heater_heater.ir

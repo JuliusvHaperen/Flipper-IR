@@ -1,0 +1,22 @@
+Golden_Interstar: which file to use for which model
+
+DSR-11000              ->  DSR-11000.ir
+G-150                  ->  G-150.ir
+G-200                  ->  G-200.ir
+GI-S100_Premium_Xpeed  ->  GI-S100_Premium_Xpeed.ir
+GI-S508                ->  GI-S508.ir
+GI-S801                ->  GI-S801.ir
+GI-S890                ->  GI-S890.ir
+GI-S890_CRCI           ->  GI-S_890_CRCI.ir
+GI-S900CI-HD           ->  GI-S900CI-HD.ir
+GI-S_890_CRCI          ->  GI-S_890_CRCI.ir
+GI_St7699              ->  GI_St7699.ir
+Gl-S780CRCI_Xpeed      ->  Gl-S780CRCI_Xpeed.ir
+HD_FTA                 ->  HD_FTA.ir
+Hypro                  ->  Hypro.ir
+Voyager1               ->  Voyager1.ir
+Voyager_II             ->  Voyager_II.ir
+Xpeed_LX1              ->  Xpeed_LX1.ir
+Xpeed_LX2              ->  Xpeed_LX2.ir
+Xpeed_LX3              ->  Xpeed_LX3.ir
+Xpeed_LX_Class_S2      ->  Xpeed_LX_Class_S2.ir

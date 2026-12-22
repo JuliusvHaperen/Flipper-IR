@@ -1,0 +1,33 @@
+Seiki: which file to use for which model
+
+BD660        ->  BD660.ir
+LC-32GL12F   ->  LC-32GL12F.ir
+LC-55TD5     ->  LC-55TD5.ir
+SB-1400      ->  SB-1400.ir
+SB162        ->  SB162.ir
+SC-50UK700N  ->  SC-50UK700N.ir
+SC-50UK900N  ->  SC-50UK900N.ir
+SC-60UK850N  ->  SC-60UK850N.ir
+SC151FS      ->  SC151FS.ir
+SC2000DVH    ->  SC2000DVH.ir
+SC324FB      ->  SC324FB.ir
+SC461TS      ->  SC461TS.ir
+SC552GS      ->  SC552GS.ir
+SE32HY10     ->  SE32HY10.ir
+SE39HXC1CA   ->  SE39HXC1CA.ir
+SE39UY04     ->  SE39-50_UY04.ir
+SE40FY19     ->  SE40FY19.ir
+SE40FY27     ->  SE40FY27.ir
+SE40FYT      ->  SE40-50_FYT.ir
+SE48FY19     ->  SE48FY19.ir
+SE48FY25     ->  SE48FY25.ir
+SE501TS      ->  SE501TS.ir
+SE50FYT      ->  SE40-50_FYT.ir
+SE50UY04     ->  SE39-50_UY04.ir
+SE55GY19     ->  SE55GY19.ir
+SE55UGT      ->  SE55UGT.ir
+SE60FYP1T    ->  SE60FYP1T.ir
+SE65GY25     ->  SE65GY25.ir
+SE65UY04     ->  SE65UY04.ir
+SR212S       ->  SR212S.ir
+SR4KP1       ->  SR4KP1.ir

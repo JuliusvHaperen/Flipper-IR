@@ -1,0 +1,4 @@
+Alfa-View: which file to use for which model
+
+42HDAVPDP58  ->  42-50_HDAVPDP58.ir
+50HDAVPDP58  ->  42-50_HDAVPDP58.ir

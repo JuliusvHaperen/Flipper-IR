@@ -1,0 +1,11 @@
+Fosmon: which file to use for which model
+
+5-Port_HDMI_8K_Switch  ->  5-Port_HDMI_8K_Switch.ir
+5_in_1_HDMI_8k         ->  5_in_1_HDMI_8k.ir
+HD1832                 ->  HD1832.ir
+HD8062                 ->  HD8062.ir
+HD8234FG               ->  HD8234FG.ir
+HD8235                 ->  HD8235.ir
+HD8235FH               ->  HD8235FH.ir
+HD8235FH_2             ->  HD8235FH.ir
+HDMI_Switcher          ->  HDMI_Switcher.ir

@@ -1,0 +1,13 @@
+HiFi_Rose: which file to use for which model
+
+RA280    ->  RA280.ir
+ra520    ->  ra520.ir
+RD160    ->  RD160.ir
+RS130    ->  RS130.ir
+RS130_2  ->  RS130_2.ir
+RS151    ->  RS151.ir
+RS151_2  ->  RS151_2.ir
+RS151B   ->  RS151B.ir
+RS250    ->  RS250.ir
+RS520    ->  RS520.ir
+RS_130   ->  RS130.ir

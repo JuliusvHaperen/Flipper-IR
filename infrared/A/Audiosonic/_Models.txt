@@ -1,0 +1,18 @@
+Audiosonic: which file to use for which model
+
+HDT909   ->  HDT909.ir
+KM-1005  ->  KM-1005.ir
+KM-1427  ->  KM-1427.ir
+KM-1502  ->  KM-1502.ir
+KM-282   ->  KM-282.ir
+KM-3011  ->  KM-3011.ir
+KM-3426  ->  KM-3426.ir
+KM-3452  ->  KM-3452.ir
+KM-5462  ->  KM-5462.ir
+KM-9316  ->  KM-9316.ir
+KM0712   ->  KM0712.ir
+KM2120   ->  KM2120.ir
+KM2410   ->  KM2410.ir
+KM54623  ->  KM54623.ir
+KM6820   ->  KM6820.ir
+KM_6820  ->  KM6820.ir

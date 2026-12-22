@@ -1,0 +1,28 @@
+Daewoo: which file to use for which model
+
+AMI-810L    ->  AMI-810L.ir
+COL1550     ->  COL1550.ir
+DLP-17D3    ->  DLP-17-20_D3.ir
+DLP-20D3    ->  DLP-17-20_D3.ir
+DLP-20D3N   ->  DLP-20D3N.ir
+DLP-26C3FB  ->  DLP-26C3FB.ir
+DS2000N     ->  DS2000N.ir
+DSL-17D3    ->  DSL-17-20_D3.ir
+DSL-20D3    ->  DSL-17-20_D3.ir
+DTA20T1     ->  DTA20T1.ir
+DTF-29      ->  DTF-29.ir
+DTQ-13V5FC  ->  DTQ-13V5FC.ir
+DV-500      ->  DV-500.ir
+DV-6T844B   ->  DV-6T844B.ir
+DV-K965     ->  DV-K965.ir
+DV-T8DN     ->  DV-T8DN.ir
+DV6T834NP   ->  DV6T834NP.ir
+DVC3000     ->  DVC3000.ir
+DVD-5900    ->  DVD-5900.ir
+DVG-6000D   ->  DVG-6000D.ir
+DVG-8400N   ->  DVG-8400N.ir
+DVG-8500N   ->  DVG-8500N.ir
+DVG-9200N   ->  DVG-9200N.ir
+DWC-055RL   ->  DWC-055RL.ir
+Q857        ->  Q857.ir
+Q857P       ->  Q857P.ir

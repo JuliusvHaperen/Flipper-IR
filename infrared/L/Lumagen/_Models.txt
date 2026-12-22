@@ -1,0 +1,10 @@
+Lumagen: which file to use for which model
+
+4140               ->  4140.ir
+4446               ->  4446.ir
+Radiance_Pro_4240  ->  Radiance_Pro_4240.ir
+Radiance_Pro_4242  ->  Radiance_Pro_4242.ir
+Radiance_Pro_4442  ->  Radiance_Pro_4442.ir
+Radiance_Pro_5348  ->  Radiance_Pro_5348.ir
+Radiance_XS        ->  Radiance_XS.ir
+RadianceXS         ->  Radiance_XS.ir

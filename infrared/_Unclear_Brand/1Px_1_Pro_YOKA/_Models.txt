@@ -1,0 +1,3 @@
+1Px_1_Pro_YOKA: which file to use for which model
+
+my_PM  ->  D/Denver/DVBC-120.ir

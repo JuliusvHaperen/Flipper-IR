@@ -1,0 +1,9 @@
+Sumvision: which file to use for which model
+
+Cyclone_LIVE        ->  Cyclone_LIVE.ir
+Cyclone_Mico_2      ->  Cyclone_Mico_2.ir
+Cyclone_Primus      ->  Cyclone_Primus.ir
+CYCLONE_PRIMUS_V.2  ->  CYCLONE_PRIMUS_V.2.ir
+Cyclone_Primus_V2   ->  CYCLONE_PRIMUS_V.2.ir
+LYNX                ->  LYNX.ir
+TITAN_GX            ->  TITAN_GX.ir

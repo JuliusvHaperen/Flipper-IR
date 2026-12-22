@@ -1,0 +1,3 @@
+Abierta: which file to use for which model
+
+tttttt  ->  D/DIRECTV/c_81-500.ir

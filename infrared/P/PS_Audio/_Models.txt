@@ -1,0 +1,27 @@
+PS_Audio: which file to use for which model
+
+BHK_Preamp                  ->  BHK_Preamp.ir
+BHK_Signature_Preamplifier  ->  BHK_Signature_Preamplifier.ir
+Direct_stream_DAC           ->  Direct_stream_DAC.ir
+DirectStream_Powerplant_12  ->  DirectStream_Powerplant_12.ir
+GCC-100                     ->  GCC-100.ir
+GCPH                        ->  GCPH.ir
+Lambda_CD_Drive             ->  Lambda_CD_Drive.ir
+pa_audio_perfect_wave_tra   ->  pa_audio_perfect_wave_tra.ir
+PerfectWave_DAC             ->  PerfectWave_DAC.ir
+PerfectWave_Power_Plant_10  ->  PerfectWave_Power_Plant_10.ir
+PerfectWave_Power_Plant_5   ->  PerfectWave_Power_Plant_5.ir
+PERFECTWAVE_TRANSPORT       ->  PERFECTWAVE_TRANSPORT.ir
+PMG_Signature_Preamplifier  ->  PMG_Signature_Preamplifier.ir
+Power_Plant_10              ->  Power_Plant_10.ir
+PowerDirector_4.7           ->  PowerDirector_4.7.ir
+PowerPlant12                ->  PowerPlant12.ir
+PST                         ->  PST.ir
+Sprout100                   ->  Sprout100.ir
+Sprout_100                  ->  Sprout100.ir
+Stellar_Gain_Cell_DAC       ->  Stellar_Gain_Cell_DAC.ir
+Stellar_Gain_Cell_DC        ->  Stellar_Gain_Cell_DC.ir
+Stellar_Phono               ->  Stellar_Phono.ir
+Stellar_Power_Plant_3       ->  Stellar_Power_Plant_3.ir
+Stellar_Strata_MkII         ->  Stellar_Strata_MkII.ir
+TRIO_P-200                  ->  TRIO_P-200.ir

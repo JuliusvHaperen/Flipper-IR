@@ -1,0 +1,4 @@
+Fosgate_Audionics: which file to use for which model
+
+FAP_T1  ->  FAP_T1.ir
+FAPT1   ->  FAP_T1.ir

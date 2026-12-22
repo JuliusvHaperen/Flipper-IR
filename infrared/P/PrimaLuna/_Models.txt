@@ -1,0 +1,9 @@
+PrimaLuna: which file to use for which model
+
+DiaLogue_One                     ->  DiaLogue_One.ir
+Dialogue_Premium                 ->  Dialogue_Premium.ir
+DiaLogue_Premium_Preamplifier    ->  DiaLogue_Premium_Preamplifier.ir
+Dialogue_Premium_Preamplifier_2  ->  DiaLogue_Premium_Preamplifier.ir
+EVO_100_DAC                      ->  EVO_100_DAC.ir
+EVO_300                          ->  EVO_300.ir
+EVO_400                          ->  EVO_400.ir

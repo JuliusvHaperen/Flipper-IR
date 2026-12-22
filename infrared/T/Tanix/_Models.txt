@@ -1,0 +1,8 @@
+Tanix: which file to use for which model
+
+Tanix_W2       ->  Tanix_W2.ir
+TX3_PRO        ->  TX3_PRO.ir
+TX6            ->  TX6.ir
+TX8_MAX        ->  TX8_MAX.ir
+W2_CoreELEC    ->  W2_CoreELEC.ir
+W2_CoreELEC_2  ->  W2_CoreELEC.ir

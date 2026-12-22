@@ -1,0 +1,7 @@
+Winix: which file to use for which model
+
+5500-2             ->  5500-2.ir
+5500-2_2           ->  5500-2.ir
+Air_Purifier_C535  ->  Air_Purifier_C535.ir
+C535               ->  C535.ir
+HEPA_filter        ->  HEPA_filter.ir

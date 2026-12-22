@@ -1,0 +1,3 @@
+uhd: which file to use for which model
+
+4k  ->  _Generic/Android_and_TV_Boxes/Z1000_PRO_4K_UHD_MEDIA_PL_z1000.ir

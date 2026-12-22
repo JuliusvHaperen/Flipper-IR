@@ -1,0 +1,4 @@
+Gresonic: which file to use for which model
+
+100_LED_Outdoor  ->  100_LED_Outdoor.ir
+100LED_Outdoor   ->  100_LED_Outdoor.ir

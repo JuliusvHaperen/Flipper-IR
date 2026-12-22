@@ -1,0 +1,4 @@
+Shava_TV: which file to use for which model
+
+HD-5301B  ->  HD-5301B.ir
+HD5301B   ->  HD-5301B.ir

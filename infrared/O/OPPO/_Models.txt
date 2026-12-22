@@ -1,0 +1,33 @@
+OPPO: which file to use for which model
+
+105_D        ->  105_D.ir
+BDP-103      ->  BDP-103.ir
+BDP-103AU    ->  BDP-103AU.ir
+BDP-103D     ->  BDP-103D.ir
+BDP-103EU    ->  BDP-103EU.ir
+BDP-105      ->  BDP-105.ir
+BDP-105D     ->  BDP-105D.ir
+BDP-105EU    ->  BDP-105EU.ir
+BDP-205      ->  BDP-205.ir
+BDP-80       ->  BDP-80.ir
+BDP-83       ->  BDP-83.ir
+BDP-93       ->  BDP-93.ir
+BDP-95       ->  BDP-95.ir
+BDP-95EU     ->  BDP-95EU.ir
+BDP103D      ->  BDP_103D.ir
+BDP_103D     ->  BDP_103D.ir
+BDP_95       ->  BDP_95.ir
+BDPxxxx      ->  BDPxxxx.ir
+DP103        ->  DP103.ir
+DV-970HD     ->  DV-970HD.ir
+DV-971H      ->  DV-971H.ir
+DV-980H      ->  DV-980H.ir
+DV-981HD     ->  DV-981HD.ir
+HA-1         ->  HA-1.ir
+HM-31        ->  HM-31.ir
+OPDV-971H    ->  OPDV-971H.ir
+Sonica_DAC   ->  Sonica_DAC.ir
+UDP-203      ->  UDP-203.ir
+UDP-205      ->  UDP-205.ir
+UDP-205_Ch2  ->  UDP-205_Ch2.ir
+UDP205       ->  UDP205.ir

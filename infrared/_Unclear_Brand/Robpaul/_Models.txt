@@ -1,0 +1,13 @@
+Robpaul: which file to use for which model
+
+Aircon       ->  Aircon.ir
+Ch2          ->  Ch2.ir
+Desk         ->  Desk.ir
+Game         ->  Game.ir
+HP           ->  HP.ir
+IPad_Switch  ->  IPad_Switch.ir
+IPads        ->  E/EZCOO/EZ-MX42PRO-HAS.ir
+Light        ->  Aircon.ir
+One          ->  One.ir
+Ropaul       ->  Ropaul.ir
+Two          ->  Two.ir

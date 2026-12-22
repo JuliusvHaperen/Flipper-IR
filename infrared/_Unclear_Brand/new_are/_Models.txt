@@ -1,0 +1,3 @@
+new_are: which file to use for which model
+
+unknown  ->  V/VWRHAR/HW-006.ir

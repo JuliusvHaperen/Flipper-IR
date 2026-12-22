@@ -1,0 +1,9 @@
+Spectral: which file to use for which model
+
+DMC-20      ->  DMC-20.ir
+DMC-30      ->  DMC-30.ir
+DMC-30SL    ->  DMC-30SL.ir
+DMC-30SS    ->  DMC-30SS.ir
+DMC-30SS_2  ->  DMC-30SS.ir
+DMC30-SS    ->  DMC-30SS.ir
+SDR-3000    ->  SDR-3000.ir

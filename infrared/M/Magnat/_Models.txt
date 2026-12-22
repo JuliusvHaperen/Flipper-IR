@@ -1,0 +1,28 @@
+Magnat: which file to use for which model
+
+DSP-2000                ->  DSP-2000.ir
+Interior_Cinema_2.1_VA  ->  Interior_Cinema_2.1_VA.ir
+Interior_Power          ->  Interior_Power.ir
+MA600                   ->  MA600.ir
+MA_1000                 ->  MA_1000.ir
+MA_800                  ->  MA_800.ir
+MC-200                  ->  MC-200.ir
+MC1                     ->  MC1.ir
+MC_400                  ->  MC_400.ir
+MCD450                  ->  MCD450.ir
+MCD850                  ->  MCD850.ir
+MMS730                  ->  MMS730.ir
+MONE                    ->  MONE.ir
+Monitor_Active_2000     ->  Monitor_Active_2000.ir
+MR780                   ->  MR780.ir
+Multi_Monitor_220       ->  Multi_Monitor_220.ir
+OMEGA_250               ->  OMEGA_250.ir
+Omega_CS12              ->  Omega_CS12.ir
+Omega_CS_12             ->  Omega_CS12.ir
+RV2                     ->  RV2.ir
+RV_4                    ->  RV_4.ir
+Sounddeck_150           ->  Sounddeck_150.ir
+Sounddeck_400_BTX       ->  Sounddeck_400_BTX.ir
+Sounddeck_600           ->  Sounddeck_600.ir
+VC_1                    ->  VC_1.ir
+WSB25                   ->  WSB25.ir

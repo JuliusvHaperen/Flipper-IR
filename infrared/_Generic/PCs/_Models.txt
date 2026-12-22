@@ -1,0 +1,20 @@
+PCs: which file to use for which model
+
+Custom_Built_PC_Scarlet_MKII              ->  Custom_Built_PC_Scarlet_MKII.ir
+Custom_PC_HTPC                            ->  Custom_PC_HTPC.ir
+HTPC_Kodi_NUC_Windows                     ->  HTPC_Kodi_NUC_Windows.ir
+HTPC_Windows_Media_Center_PC_HTPC_Windows_Media_Center_PC  ->  HTPC_Windows_Media_Center_PC_HTPC_Windows_Media_Center_PC.ir
+HTPC_Windows_Media_Center_PC_PC           ->  HTPC_Windows_Media_Center_PC_PC.ir
+HTPC_Windows_Media_Center_PC_Pc_Fernbedienung  ->  HTPC_Windows_Media_Center_PC_Pc_Fernbedienung.ir
+HTPC_Windows_Media_Center_PC_Remote       ->  HTPC_Windows_Media_Center_PC_Remote.ir
+Media_Center_PC_HTPC_generic_IR_remote    ->  Media_Center_PC_HTPC_generic_IR_remote.ir
+Media_Center_PC_media_center              ->  Media_Center_PC_media_center.ir
+Media_Center_PC_Raspberry_Pi              ->  Media_Center_PC_Raspberry_Pi.ir
+Mediacenter_Mediacenter                   ->  Mediacenter_Mediacenter.ir
+Mini_PC_gen_tico                          ->  Mini_PC_gen_tico.ir
+Mini_PC_Temiloco                          ->  Mini_PC_Temiloco.ir
+Na-Rech_HTPC_Geh_use                      ->  Na-Rech_HTPC_Geh_use.ir
+pc_Origen                                 ->  pc_Origen.ir
+PC_Remote_pc                              ->  PC_Remote_pc.ir
+PC_Remote_PC_Remote                       ->  PC_Remote_PC_Remote.ir
+Salman-PLEC_PC_Salman_1                   ->  Mini_PC_Temiloco.ir

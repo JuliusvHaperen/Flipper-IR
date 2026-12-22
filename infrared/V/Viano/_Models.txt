@@ -1,0 +1,5 @@
+Viano: which file to use for which model
+
+TV43UHD4K  ->  TV43-55_UHD4K.ir
+TV50UHD4K  ->  TV43-55_UHD4K.ir
+TV55UHD4K  ->  TV43-55_UHD4K.ir

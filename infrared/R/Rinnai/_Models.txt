@@ -1,0 +1,5 @@
+Rinnai: which file to use for which model
+
+Avenger_25   ->  Avenger_25.ir
+Dynamo_15    ->  Dynamo_15.ir
+Dynamo_15_2  ->  Dynamo_15.ir

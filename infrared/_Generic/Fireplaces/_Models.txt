@@ -1,0 +1,13 @@
+Fireplaces: which file to use for which model
+
+chemin_e_led_chemin_e_led              ->  chemin_e_led_chemin_e_led.ir
+Digital_Fireplace_1_TV_Stand           ->  Digital_Fireplace_1_TV_Stand.ir
+FIRE_PLACE                             ->  FIRE_PLACE.ir
+fireplace_costco                       ->  fireplace_costco.ir
+fireplace_power_timer_color_brightnes  ->  fireplace_power_timer_color_brightnes.ir
+Generic_RGB_Heater_Fireplace           ->  Generic_RGB_Heater_Fireplace.ir
+intertek_fireplace                     ->  M/Meble_Furniture/Meble_Furniture_ManhattanBlack.ir
+intertek_GT-RL-FL                      ->  intertek_GT-RL-FL.ir
+Kominek_EF-800020                      ->  Kominek_EF-800020.ir
+Kominek_kominek                        ->  Kominek_kominek.ir
+LED_Kamin_Einsatz_Irgendeiner          ->  LED_Kamin_Einsatz_Irgendeiner.ir

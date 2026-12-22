@@ -1,0 +1,6 @@
+Harmony_Beta: which file to use for which model
+
+IPTV_Player               ->  A/AirTV/AirTV_Player.ir
+Severtson                 ->  Severtson.ir
+Test_Amigo_7X             ->  Test_Amigo_7X.ir
+Test_E-Vision_Laser_5000  ->  V/Vivitek/H1186-WT.ir

@@ -1,0 +1,6 @@
+Micca: which file to use for which model
+
+M1503Z          ->  M1503Z.ir
+micca_Speck_4K  ->  micca_Speck_4K.ir
+Speck_G2        ->  Speck_G2.ir
+Speck_G2_2      ->  Speck_G2.ir

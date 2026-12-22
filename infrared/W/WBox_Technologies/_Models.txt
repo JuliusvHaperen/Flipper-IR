@@ -1,0 +1,5 @@
+WBox_Technologies: which file to use for which model
+
+HD2S        ->  HD2S.ir
+OE-55LED4K  ->  OE-55-65_LED4K.ir
+OE-65LED4K  ->  OE-55-65_LED4K.ir

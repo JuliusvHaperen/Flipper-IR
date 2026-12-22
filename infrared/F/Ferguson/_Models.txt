@@ -1,0 +1,37 @@
+Ferguson: which file to use for which model
+
+ARIVA200         ->  ARIVA_200.ir
+ARIVA203         ->  ARIVA203.ir
+ARIVA_100        ->  ARIVA_100.ir
+ARIVA_100E       ->  ARIVA_100E.ir
+Ariva_102_Mini   ->  Ariva_102_Mini.ir
+Ariva_103        ->  Ariva_103.ir
+Ariva_153_Combo  ->  Ariva_153_Combo.ir
+ARIVA_200        ->  ARIVA_200.ir
+Ariva_202E       ->  Ariva_202E.ir
+Ariva_203        ->  Ariva_203.ir
+Ariva_250_Combo  ->  Ariva_250_Combo.ir
+Ariva_252_Combo  ->  Ariva_252_Combo.ir
+Ariva_253_Combo  ->  Ariva_253_Combo.ir
+ARIVA_4K         ->  ARIVA_4K.ir
+ARIVA_4K_combo   ->  ARIVA_4K_combo.ir
+Ariva_52E        ->  Ariva_52E.ir
+ARIVA_HD_combo   ->  ARIVA_HD_combo.ir
+Ariva_Link_200   ->  Ariva_Link_200.ir
+Ariva_Link_TT    ->  Ariva_Link_TT.ir
+Ariva_S300       ->  Ariva_S300.ir
+Ariva_T265       ->  Ariva_T265.ir
+Ariva_T50        ->  Ariva_T50.ir
+Ariva_T55        ->  Ariva_T55.ir
+Ariva_T60        ->  Ariva_T60.ir
+Ariva_T65        ->  Ariva_T65.ir
+Ariva_T650i      ->  Ariva_T650i.ir
+ARIVA_T70        ->  ARIVA_T70.ir
+Ariva_T750i      ->  Ariva_T750i.ir
+Ariva_T760i      ->  Ariva_T760i.ir
+ARIVA_TT_HD_PVR  ->  ARIVA_TT_HD_PVR.ir
+FT-8200HD        ->  FT-8200HD.ir
+FT-8300HD        ->  FT-8300HD.ir
+FT_8100HD        ->  FT_8100HD.ir
+FV606HV          ->  FV606HV.ir
+HF-8900HD        ->  HF-8900HD.ir

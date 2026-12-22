@@ -1,0 +1,3 @@
+kkk: which file to use for which model
+
+lip  ->  H/Hisense/_Unclear_Model/j.ir

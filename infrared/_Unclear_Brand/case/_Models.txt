@@ -1,0 +1,4 @@
+case: which file to use for which model
+
+v6_Plus     ->  v6_Plus_v2.ir
+v6_Plus_v2  ->  v6_Plus_v2.ir

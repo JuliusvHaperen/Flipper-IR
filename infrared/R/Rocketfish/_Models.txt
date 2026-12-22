@@ -1,0 +1,9 @@
+Rocketfish: which file to use for which model
+
+AV_Switch      ->  AV_Switch.ir
+RF-AV21SWITCH  ->  RF-AV21SWITCH.ir
+RF-G1185       ->  RF-G1185.ir
+RF-G1480       ->  RF-G1480.ir
+RF-G1501       ->  RF-G1501.ir
+RF-G1501_2     ->  RF-G1501.ir
+RF-G1501_3     ->  RF-G1501.ir

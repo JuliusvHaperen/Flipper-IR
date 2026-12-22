@@ -1,0 +1,16 @@
+Douk_Audio: which file to use for which model
+
+A10        ->  A10.ir
+DAC-Q11    ->  DAC-Q11.ir
+L3         ->  L3.ir
+PW-6       ->  PW-6.ir
+Q11        ->  Q11.ir
+SP-102PRO  ->  SP-102PRO.ir
+ST-01_Pro  ->  ST-01_Pro.ir
+VA3        ->  VA3.ir
+VFD253     ->  VFD253.ir
+VU102      ->  VU102.ir
+VU3_PRO    ->  VU3Pro.ir
+VU3Pro     ->  VU3Pro.ir
+VU_2       ->  VU_2.ir
+vu_meter   ->  vu_meter.ir

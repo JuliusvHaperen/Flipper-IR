@@ -1,0 +1,8 @@
+WiMiUS: which file to use for which model
+
+9800L      ->  9800L.ir
+K9         ->  K9.ir
+P62        ->  P62.ir
+P62_Pro    ->  P62_Pro.ir
+P62_Pro_2  ->  P62_Pro.ir
+P64        ->  P64.ir

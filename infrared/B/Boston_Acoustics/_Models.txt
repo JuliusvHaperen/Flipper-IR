@@ -1,0 +1,16 @@
+Boston_Acoustics: which file to use for which model
+
+Acoustics_SoundWare_xs  ->  Acoustics_SoundWare_xs.ir
+AVR-7120                ->  AVR-7120.ir
+DT-6000                 ->  DT-6000.ir
+i-DS3plus               ->  i-DS3plus.ir
+Recepter_Radio_HD       ->  Recepter_Radio_HD.ir
+Sound_Bar_Cinema        ->  _Unclear_Model/Sound_Bar_Cinema.ir
+Sound_Ware_XS_2.1       ->  Sound_Ware_XS_2.1.ir
+SoundWare_xs            ->  SoundWare_xs.ir
+TVee10                  ->  TVee10.ir
+TVee25                  ->  TVee25.ir
+TVee26                  ->  TVee26.ir
+Tvee_Model_30           ->  Tvee_Model_30.ir
+TVee_One                ->  TVee_One.ir
+TVee_One_2              ->  TVee_One.ir

@@ -1,0 +1,5 @@
+Coolgeek: which file to use for which model
+
+CD_m1  ->  CD_m1.ir
+M1     ->  M1.ir
+M1_2   ->  M1.ir

@@ -1,0 +1,9 @@
+Techwood: which file to use for which model
+
+50AO4USB                ->  50-65_AO4USB.ir
+55AO2USB                ->  55AO2USB.ir
+65AO4USB                ->  50-65_AO4USB.ir
+Natus_S_1026_FHD_DVB-T  ->  Natus_S_1026_FHD_DVB-T.ir
+TW-S2-7100              ->  TW-S2-7100.ir
+U40T52                  ->  U40T52.ir
+U50T52D                 ->  U50T52D.ir

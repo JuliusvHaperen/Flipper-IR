@@ -1,0 +1,7 @@
+AVMTON: which file to use for which model
+
+4K60Hz_4_4_4          ->  4K60Hz_4_4_4_2.ir
+4K60Hz_4_4_4_2        ->  4K60Hz_4_4_4_2.ir
+4K_3-port             ->  4K_3-port.ir
+AVMTON_HDMI_Switch_1  ->  _Unclear_Model/AVMTON_HDMI_Switch_1.ir
+HDMI_2.0_Switch_3x1   ->  HDMI_2.0_Switch_3x1.ir

@@ -1,5 +1,5 @@
 # Flipper-IR
-A collection of .ir files from the SofaBaton databse for Flipper Zero.
+A collection of .ir files from the SofaBaton database for Flipper Zero.
 
 Sorted by first letter of brand name/brand name/model
 
